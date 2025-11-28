@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello</h1>
+    <form action="/index" method="POST">
+        <label for="num1">First num:</label>
+        <input type="text" required name="num1" id="">
+        <label for="num2">Second num:</label>
+        <input type="text" required name="num2" id="">
+        <button type="submit">calculate</button>
+    </form>
+    {{if .result}}
+    <p>Result: {{.result}}</p>
+    {{end}}
+    {{if .error}}
+    <p style="color: red;">{{.error}}</p>
+    {{end}}
+</body>
+</html>
